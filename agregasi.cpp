@@ -12,5 +12,6 @@ int main()
     //deklarasi dan pemberian nilai variabel pointer untuk objek dari class ibu dan anak
     Ibu* varIbu = new Ibu("rani");
     Ibu* varIbu2 = new Ibu("sari");
-0;
+    anak* varAnak1 = new anak("tono");
+  
 }
