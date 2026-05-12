@@ -9,5 +9,7 @@ using namespace std;
 
 int main()
 {
-  
+    //deklarasi dan pemberian nilai variabel pointer untuk objek dari class ibu dan anak
+    Ibu* varIbu = new Ibu("rani");
+   
 }
