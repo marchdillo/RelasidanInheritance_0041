@@ -25,5 +25,5 @@ int main()
     varIbu->cetakAnak();
     varIbu2->cetakAnak();
 
-    
+    return 0;
 }
