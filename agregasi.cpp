@@ -19,5 +19,6 @@ int main()
     //pemanggilan dan pemberian argument pada prosedur tambahAnak()
     varIbu->tambahAnak(varAnak1);
     varIbu->tambahAnak(varAnak2);
- 
+    varIbu2->tambahAnak(varAnak3);
+
 }
